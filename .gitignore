@@ -1,0 +1,38 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+
+# PyInstaller 构建产物
+build/
+dist/
+*.spec
+八股/
+# 个人数据（不入库）
+favorites.json
+wrong.json
+.env
+my_agent.py
+question_picker.py
+
+# 临时测试文件
+test_*.py
+test_*.txt
+
+# 编辑器 / 系统文件
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
+
+# Word 临时文件
+~$*.docx
+~$*.xlsx
+
+# 内部文档（可选，按需取消注释）
+AGENT_INTEGRATION_DESIGN.md
+AGENT_INTEGRATION_TODO.md
+TODO.md
+纯本地随机抽题器（MVP版本）设计文档.md

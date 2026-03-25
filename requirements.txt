@@ -1,0 +1,7 @@
+langchain-core>=0.1.0
+langchain-openai>=0.1.0
+langchain-community>=0.1.0
+langgraph>=0.1.0
+tavily-python>=0.1.0
+tkinterdnd2>=0.4.0
+
